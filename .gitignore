@@ -1,0 +1,24 @@
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Frontend build/deps
+frontend/node_modules/
+frontend/dist/
+
+# Training artifacts and datasets
+backend/runs/
+backend/dataset/
+
+# Model and large binaries
+backend/*.pt
+*.zip
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
